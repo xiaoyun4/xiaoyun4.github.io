@@ -7,7 +7,7 @@
 
 # Site Settings
 title                    : "Lingyun Yu"
-description              : "Lingyun Yu is a Research Professor & Tenured Associate Professor at the School of New Media and Communication, Tianjin University."
+description              : "Lingyun Yu is a Research Professor (Tenured Associate Professor） at the School of New Media and Communication, Tianjin University."
 repository               : "xiaoyun4/yuly-homepage.github.io"
 google_scholar_stats_use_cdn : true
 
@@ -23,7 +23,7 @@ baidu_site_verification  :  # get baidu_site_verification from https://ziyuan.ba
 author:
   name             : "Lingyun Yu"
   avatar           : "images/lingyun.jpg"
-  bio              : "Research Professor & Tenured Associate Professor at TJU"
+  bio              : "Research Professor，Tenured Associate Professor at TJU"
   location         : "Tianjin, China"
   employer         : "TJU"
   pubmed           : 
