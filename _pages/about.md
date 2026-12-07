@@ -23,8 +23,9 @@ My research interests include neural machine translation and computer vision. I 
 
 
 # 🔥 News
-- *2022.02*: &nbsp;🎉🎉 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet. 
-- *2022.02*: &nbsp;🎉🎉 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet. 
+- *2026.09*: &nbsp;🎉🎉 Two regular papers accepted by NeurIPS. Congrats to Huangchao Song and Yuhao Sun!. 
+- *2026.06*: &nbsp;🎉🎉 Regular paper accepted by IEEE TVCG. Congrats to Fengyuan Liu!.
+- *2026.05*: &nbsp;🎉🎉 Regular papers accepted by ICLR, ICML, IJCAI. Congrats to Fengyuan Miao, Yuhao Sun, and Cong Li!.
 
 # 📝 Publications 
 
