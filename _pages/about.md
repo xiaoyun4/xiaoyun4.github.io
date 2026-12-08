@@ -106,7 +106,7 @@ Fengyuan Miao, Shancheng Fang*, **Lingyun Yu\***, Yadong Qu, Yuhao Sun, Xiaorui 
      **Neurocomputing**
 
 
-  - [基于概念提示微调的生成图像检测](https://castjournals.cast.org.cn/joweb/xxdkjs/CN/1254010454318191085), 王卓，方鸣骐，**于灵云\***，谢洪涛。
+  - [基于概念提示微调的生成图像检测](https://castjournals.cast.org.cn/joweb/xxdkjs/CN/1254010454318191085), 王卓，方鸣骐，**于灵云\***，谢洪涛.
 
     **信息对抗技术**，**荣获第七届“纵横”网络空间安全创新论坛优秀论文**
 
@@ -194,9 +194,9 @@ Fengyuan Miao, Shancheng Fang*, **Lingyun Yu\***, Yadong Qu, Yuhao Sun, Xiaorui 
 
     **ACM Transactions on the Web**
 
-  - [深度人脸伪造与检测技术综述](https://doi.org/10.16511/j.cnki.qhdxxb.2023.21.002), 谢天，**于灵云\***，罗常伟，谢洪涛，张勇东。
+  - [深度人脸伪造与检测技术综述](https://doi.org/10.16511/j.cnki.qhdxxb.2023.21.002), 谢天，**于灵云\***，罗常伟，谢洪涛，张勇东.
 
-    **清华大学学报(自然科学版):1-16**.
+    **清华大学学报(自然科学版):1-16**
 
 - **2021-2022**
 
