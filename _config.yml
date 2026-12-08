@@ -23,8 +23,8 @@ baidu_site_verification  :  # get baidu_site_verification from https://ziyuan.ba
 author:
   name             : "Lingyun Yu"
   avatar           : "images/lingyun.jpg"
-  bio              : "Research Professor"
-  #bio1             : "Tenured Associate Professor",
+  bio              : "Research Professor/Doctoral Supervisor"
+  #bio1             : "Tenured Associate Professor"
   #bio2             : "Doctoral Supervisor"
   employer         : "Tianjin University"
   location         : "Tianjin, China"
