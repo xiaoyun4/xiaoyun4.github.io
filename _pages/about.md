@@ -99,8 +99,8 @@ Fengyuan Miao, Shancheng Fang*, **Lingyun Yu\***, Yadong Qu, Yuhao Sun, Xiaorui 
 
 # 📝 More Publications 
 - **2025**
-  
-**TalkingAvatar: Learning 3D Talking Human Avatar via NeRF**<br>, <strong>Lingyun Yu,</strong> Chuang Chen\*, Chuanbin Liu, Wu Liu and Quanwei Yang<br>, Neurocomputing
+  - [TalkingAvatar: Learning 3D Talking Human Avatar via NeRF](https://www.sciencedirect.com/science/article/abs/pii/S092523122502185X), **Lingyun Yu**, Chuang Chen\*, Chuanbin Liu, Wu Liu and Quanwei Yang, **Neurocomputing**
+
 
 **基于概念提示微调的生成图像检测**<br>, 王卓，方鸣骐，<strong>于灵云\*，</strong>谢洪涛<br>, 信息对抗技术<br>
 荣获第七届”纵横“网络空间安全创新论坛优秀论文
