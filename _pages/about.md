@@ -274,7 +274,7 @@ Fengyuan Miao, Shancheng Fang*, **Lingyun Yu\***, Yadong Qu, Yuhao Sun, Xiaorui 
 - *2022.10*: 荣获第二届广播电视和网络视听人工智能应用创新大赛的创新项目优秀，[获奖公告](http://www.nrta.gov.cn/art/2022/11/1/art_113_62625.html)
 - *2020.05*: Excellent graduates, USTC
 - *2019.10*: Suzhou Industrial Park Scholarship, USTC
-- *2019.07*: 1st place, ACMMultimedia "AI Meets Beauty" challenge
+- *2019.07*: 1st place, ACM Multimedia "AI Meets Beauty" challenge
 - *2017.09*: National Scholarships, USTC
 - *2015.05*: Excellent graduates, CUMT
 
