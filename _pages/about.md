@@ -104,168 +104,168 @@ Fengyuan Miao, Shancheng Fang*, **Lingyun Yu\***, Yadong Qu, Yuhao Sun, Xiaorui 
      **Neurocomputing**
 
 
-- [基于概念提示微调的生成图像检测](https://castjournals.cast.org.cn/joweb/xxdkjs/CN/1254010454318191085), 王卓，方鸣骐，**于灵云\***，谢洪涛。
+  - [基于概念提示微调的生成图像检测](https://castjournals.cast.org.cn/joweb/xxdkjs/CN/1254010454318191085), 王卓，方鸣骐，**于灵云\***，谢洪涛。
 
     **信息对抗技术**
 
     **荣获第七届“纵横”网络空间安全创新论坛优秀论文**
 
-- [Forensic-MoE: Exploring Comprehensive Synthetic Image Detection Traces with Mixture of Experts](https://doi.org/10.1109/iccv51701.2025.01651), Mingqi Fang, Ziguang Li, **Lingyun Yu\***, Quanwei Yang, Hongtao Xie, Yongdong Zhang.
+  - [Forensic-MoE: Exploring Comprehensive Synthetic Image Detection Traces with Mixture of Experts](https://doi.org/10.1109/iccv51701.2025.01651), Mingqi Fang, Ziguang Li, **Lingyun Yu\***, Quanwei Yang, Hongtao Xie, Yongdong Zhang.
 
     **ICCV2025**
 
-- [GestureHYDRA: Semantic Co-speech Gesture Synthesis via Hybrid Modality Diffusion Transformer and Cascaded-Synchronized Retrieval-Augmented Generation](https://doi.org/10.1109/iccv51701.2025.01172), Quanwei Yang, Luying Huang, Kaisiyuan Wang, Jiazhi Guan, Shengyi He, Fengguo Li, Hang Zhou, **Lingyun Yu**, Yingying Li, Haocheng Feng, Hongtao Xie.
+  - [GestureHYDRA: Semantic Co-speech Gesture Synthesis via Hybrid Modality Diffusion Transformer and Cascaded-Synchronized Retrieval-Augmented Generation](https://doi.org/10.1109/iccv51701.2025.01172), Quanwei Yang, Luying Huang, Kaisiyuan Wang, Jiazhi Guan, Shengyi He, Fengguo Li, Hang Zhou, **Lingyun Yu**, Yingying Li, Haocheng Feng, Hongtao Xie.
 
     **ICCV2025**
 
-- [Proactive Deepfake Detection via Self-Verifiable Semantic Watermarking](https://doi.org/10.1145/3746027.3755587), Peiqi Jiang, Bohan Lei, Yuhao Sun, **Lingyun Yu**, Zhineng Chen, Hongtao Xie, Yongdong Zhang.
+  - [Proactive Deepfake Detection via Self-Verifiable Semantic Watermarking](https://doi.org/10.1145/3746027.3755587), Peiqi Jiang, Bohan Lei, Yuhao Sun, **Lingyun Yu**, Zhineng Chen, Hongtao Xie, Yongdong Zhang.
 
     **ACM MM2025**
 
-- [THGS: Lifelike Talking Human Avatar Synthesis from Monocular Video via 3D Gaussian Splatting](https://doi.org/10.1111/cgf.15282), Chuang Chen, **Lingyun Yu\***, Quanwei Yang, Aihua Zheng and Hongtao Xie.
+  - [THGS: Lifelike Talking Human Avatar Synthesis from Monocular Video via 3D Gaussian Splatting](https://doi.org/10.1111/cgf.15282), Chuang Chen, **Lingyun Yu\***, Quanwei Yang, Aihua Zheng and Hongtao Xie.
 
     **Computer Graphics Forum**
 
-- [High Fidelity Face Swapping via Facial Texture and Structure Consistency Mining](https://doi.org/10.1109/tmm.2025.3565975), Fengyuan Liu, **Lingyun Yu\***, Quanwei Yang, Meng Shao and Hongtao Xie.
+  - [High Fidelity Face Swapping via Facial Texture and Structure Consistency Mining](https://doi.org/10.1109/tmm.2025.3565975), Fengyuan Liu, **Lingyun Yu\***, Quanwei Yang, Meng Shao and Hongtao Xie.
 
     **IEEE Transactions on Multimedia**
 
 - **2024**
 
-- [Distilling Multi-level Semantic Cues across Multi-modalities for Face Forgery Detection](https://doi.org/10.1109/tcsvt.2024.3524602), **Lingyun Yu**, Tian Xie, Chuanbin Liu, Guoqing Jin, Zhiguo Ding, and Hongtao Xie.
+  - [Distilling Multi-level Semantic Cues across Multi-modalities for Face Forgery Detection](https://doi.org/10.1109/tcsvt.2024.3524602), **Lingyun Yu**, Tian Xie, Chuanbin Liu, Guoqing Jin, Zhiguo Ding, and Hongtao Xie.
 
     **IEEE Transactions on Circuits and Systems for Video Technology**
 
-- [IDSeq: Decoupled and Sequentially Detecting and Grounding Multi-modal MediaManipulation](https://ojs.aaai.org/index.php/AAAI/article/download/32029/34184), Runxin Liu, Tian Xie, Jiaming Li, **Lingyun Yu\***, and Hongtao Xie.
+  - [IDSeq: Decoupled and Sequentially Detecting and Grounding Multi-modal MediaManipulation](https://ojs.aaai.org/index.php/AAAI/article/download/32029/34184), Runxin Liu, Tian Xie, Jiaming Li, **Lingyun Yu\***, and Hongtao Xie.
 
     **The Thirty-Ninth AAAI Conference on Artificial Intelligence (AAAI2025)**
 
-- [ShowMaker: Creating High-Fidelity 2D Human Video via Fine-Grained Diffusion Modeling](https://proceedings.neurips.cc/paper_files/paper/2024/hash/5b0c0b2c2efdd736a53688ebfdc3bcdb-Abstract-Conference.html), Quanwei Yang, Jiazhi Guan, Kaisiyuan Wang\*, **Lingyun Yu**, Wenqing Chu, Hang Zhou, ZhiQiang Feng, Haocheng Feng, Errui Ding, Jingdong Wang, and Hongtao Xie\*.
+  - [ShowMaker: Creating High-Fidelity 2D Human Video via Fine-Grained Diffusion Modeling](https://proceedings.neurips.cc/paper_files/paper/2024/hash/5b0c0b2c2efdd736a53688ebfdc3bcdb-Abstract-Conference.html), Quanwei Yang, Jiazhi Guan, Kaisiyuan Wang\*, **Lingyun Yu**, Wenqing Chu, Hang Zhou, ZhiQiang Feng, Haocheng Feng, Errui Ding, Jingdong Wang, and Hongtao Xie\*.
 
     **The Thirty-eighth Annual Conference on Neural Information Processing Systems (NIPS)**
 
-- [Symmetrical Siamese network for pose-guided person synthesis](https://doi.org/10.1016/j.cviu.2024.104134), Quanwei Yang, **Lingyun Yu**, Fengyuan Liu, Yun Song\*, Meng Shao, Guoqing Jin, and Hongtao Xie.
+  - [Symmetrical Siamese network for pose-guided person synthesis](https://doi.org/10.1016/j.cviu.2024.104134), Quanwei Yang, **Lingyun Yu**, Fengyuan Liu, Yun Song\*, Meng Shao, Guoqing Jin, and Hongtao Xie.
 
     **Computer Vision and Image Understanding**
 
-- [Control-Talker: A Rapid-Customization Talking Head Generation Method for Multi-Condition Control and High-Texture Enhancement](https://doi.org/10.1145/3664647.3681644), Yiding Li, **Lingyun Yu\***, Li Wang, and Hongtao Xie.
+  - [Control-Talker: A Rapid-Customization Talking Head Generation Method for Multi-Condition Control and High-Texture Enhancement](https://doi.org/10.1145/3664647.3681644), Yiding Li, **Lingyun Yu\***, Li Wang, and Hongtao Xie.
 
     **ACM MULTIMEDIA 2024**
 
-- [IEIRNet: Inconsistency Exploiting Based Identity Rectification for Face Forgery Detection](https://doi.org/10.1109/tmm.2024.3453066), Mingqi Fang, **Lingyun Yu\***, Yun Song, Yongdong Zhang, and Hongtao Xie.
+  - [IEIRNet: Inconsistency Exploiting Based Identity Rectification for Face Forgery Detection](https://doi.org/10.1109/tmm.2024.3453066), Mingqi Fang, **Lingyun Yu\***, Yun Song, Yongdong Zhang, and Hongtao Xie.
 
     **IEEE Transactions on Multimedia**
 
-- [Exploring Bi-Level Inconsistency via Blended Images for Generalizable Face Forgery Detection](https://doi.org/10.1109/tifs.2024.3417266), Peiqi Jiang, Hongtao Xie\*, **Lingyun Yu**, Guoqing Jin, and Yongdong Zhang.
+  - [Exploring Bi-Level Inconsistency via Blended Images for Generalizable Face Forgery Detection](https://doi.org/10.1109/tifs.2024.3417266), Peiqi Jiang, Hongtao Xie\*, **Lingyun Yu**, Guoqing Jin, and Yongdong Zhang.
 
     **IEEE Transactions on Information Forensics and Security**
 
-- [Generalizable Speech Spoofing Detection Against Silence Trimming with Data Augmentation and Multi-task Meta-Learning](https://doi.org/10.1109/taslp.2024.3414340), Li Wang, **Lingyun Yu\***, Yongdong Zhang, Hongtao Xie\*.
+  - [Generalizable Speech Spoofing Detection Against Silence Trimming with Data Augmentation and Multi-task Meta-Learning](https://doi.org/10.1109/taslp.2024.3414340), Li Wang, **Lingyun Yu\***, Yongdong Zhang, Hongtao Xie\*.
 
     **IEEE/ACM Transactions on Audio, Speech and Language Processing.**
 
-- [Fast speech style adaptation with adjustable prosody and variable duration](https://doi.org/10.52396/justc-2023-0135), Zhiqiang Hua, **Lingyun Yu\***, Chuanbin Liu, Hongtao Xie, Dengdi Sun.
+  - [Fast speech style adaptation with adjustable prosody and variable duration](https://doi.org/10.52396/justc-2023-0135), Zhiqiang Hua, **Lingyun Yu\***, Chuanbin Liu, Hongtao Xie, Dengdi Sun.
 
     **Journal of University of Science and Technology of China (JUSTC)**
 
-- [A Detail-Aware Transformer to Generalisable Face Forgery Detection](https://doi.org/10.1109/tcsvt.2024.3509693), Jiaming Li, **Lingyun Yu\***, Runxin Liu, Hongtao Xie.
+  - [A Detail-Aware Transformer to Generalisable Face Forgery Detection](https://doi.org/10.1109/tcsvt.2024.3509693), Jiaming Li, **Lingyun Yu\***, Runxin Liu, Hongtao Xie.
 
     **IEEE Transactions on Circuits and Systems for Video Technology**
 
-- [DiffAM: Diffusion-based Adversarial Makeup Transfer for Facial Privacy Protection](https://doi.org/10.1109/cvpr52733.2024.02321), Yuhao Sun, **Lingyun Yu\***, Hongtao Xie, Jiaming Li, Yongdong Zhang.
+  - [DiffAM: Diffusion-based Adversarial Makeup Transfer for Facial Privacy Protection](https://doi.org/10.1109/cvpr52733.2024.02321), Yuhao Sun, **Lingyun Yu\***, Hongtao Xie, Jiaming Li, Yongdong Zhang.
 
     **IEEE / CVF Computer Vision and Pattern Recognition Conference (CVPR2024)**
 
-- [STIDNet: Identity-Aware Face Forgery Detection with Spatiotemporal Knowledge Distillation](https://doi.org/10.1109/tcss.2024.3356549), Mingqi Fang, **Lingyun Yu\***, Hongtao Xie, Qingfeng Tan∗, Zhiyuan Tan, Amir Hussain, Zezheng Wang, Jiahong Li, and Zhihong Tian.
+  - [STIDNet: Identity-Aware Face Forgery Detection with Spatiotemporal Knowledge Distillation](https://doi.org/10.1109/tcss.2024.3356549), Mingqi Fang, **Lingyun Yu\***, Hongtao Xie, Qingfeng Tan∗, Zhiyuan Tan, Amir Hussain, Zezheng Wang, Jiahong Li, and Zhihong Tian.
 
     **IEEE Transactions on Computational Social Systems**
   
 - **2023**
   
-- [RAIRNet: Region-Aware Identity Rectification for Face Forgery Detection](https://doi.org/10.1145/3581783.3612321), Mingqi Fang, **Lingyun Yu\***, Hongtao Xie, Junqiang Wu, Zezheng Wang, Jiahong Li, Yongdong Zhang.
+  - [RAIRNet: Region-Aware Identity Rectification for Face Forgery Detection](https://doi.org/10.1145/3581783.3612321), Mingqi Fang, **Lingyun Yu\***, Hongtao Xie, Junqiang Wu, Zezheng Wang, Jiahong Li, Yongdong Zhang.
 
     **In Proceedings of the 31th ACM International Conference on Multimedia**
 
-- [High Fidelity Face Swapping via Semantics Disentanglement and Structure Enhancement](https://doi.org/10.1145/3581783.3612215), Fengyuan Liu, **Lingyun Yu\***, Hongtao Xie, Chuanbin Liu, Zhiguo Ding, Quanwei Yang, Yongdong Zhang.
+  - [High Fidelity Face Swapping via Semantics Disentanglement and Structure Enhancement](https://doi.org/10.1145/3581783.3612215), Fengyuan Liu, **Lingyun Yu\***, Hongtao Xie, Chuanbin Liu, Zhiguo Ding, Quanwei Yang, Yongdong Zhang.
 
     **In Proceedings of the 31th ACM International Conference on Multimedia**
 
-- [Constructing Spatio-Temporal Graphs for Face Forgery Detection](https://doi.org/10.1145/3580512), Zhihua Shang, Hongtao Xie, **Lingyun Yu\***, Zhengjun Zha, and Yongdong Zhang.
+  - [Constructing Spatio-Temporal Graphs for Face Forgery Detection](https://doi.org/10.1145/3580512), Zhihua Shang, Hongtao Xie, **Lingyun Yu\***, Zhengjun Zha, and Yongdong Zhang.
 
     **ACM Transactions on the Web**
 
-- [深度人脸伪造与检测技术综述](https://doi.org/10.16511/j.cnki.qhdxxb.2023.21.002), 谢天，**于灵云\***，罗常伟，谢洪涛，张勇东。
+  - [深度人脸伪造与检测技术综述](https://doi.org/10.16511/j.cnki.qhdxxb.2023.21.002), 谢天，**于灵云\***，罗常伟，谢洪涛，张勇东。
 
     **清华大学学报(自然科学版):1-16**.
 
 - **2021-2022**
 
-- [Multimodal Learning for Temporally Coherent Talking Face Generation with Articulator Synergy](https://doi.org/10.1109/tmm.2021.3091863), **Lingyun Yu**, Hongtao Xie and Yongdong Zhang.
+  - [Multimodal Learning for Temporally Coherent Talking Face Generation with Articulator Synergy](https://doi.org/10.1109/tmm.2021.3091863), **Lingyun Yu**, Hongtao Xie and Yongdong Zhang.
 
     **IEEE Transactions on Multimedia**
 
-- [Wavelet-enhanced Weakly Supervised Local Feature Learning for Face Forgery Detection.](https://doi.org/10.1145/3503161.3547832), Jiaming Li, Hongtao Xie\*, **Lingyun Yu**, and Yongdong Zhang.
+  - [Wavelet-enhanced Weakly Supervised Local Feature Learning for Face Forgery Detection.](https://doi.org/10.1145/3503161.3547832), Jiaming Li, Hongtao Xie\*, **Lingyun Yu**, and Yongdong Zhang.
 
     **ACM MM2022**
 
-- [Attention-Guided Transformation-Invariant Attack for Black-Box Adversarial Examples](https://doi.org/10.1002/int.22808), Jiaqi Zhu, Feng Dai, **Lingyun Yu**, HongtaoXie\*, Lidong Wang, Bo Wu, Yongdong Zhang.
+  - [Attention-Guided Transformation-Invariant Attack for Black-Box Adversarial Examples](https://doi.org/10.1002/int.22808), Jiaqi Zhu, Feng Dai, **Lingyun Yu**, HongtaoXie\*, Lidong Wang, Bo Wu, Yongdong Zhang.
 
     **International Journal of Intelligent Systems**
 
-- [Dynamic-aware Federated Learning for Face Forgery Video Detection](https://doi.org/10.1145/3501814), Ziheng Hu, Hongtao Xie\*, **Lingyun Yu**, Xingyu Gao\*, Zhihua Shang, Yongdong Zhang.
+  - [Dynamic-aware Federated Learning for Face Forgery Video Detection](https://doi.org/10.1145/3501814), Ziheng Hu, Hongtao Xie\*, **Lingyun Yu**, Xingyu Gao\*, Zhihua Shang, Yongdong Zhang.
 
     **ACM Transactions on Intelligent Systems and Technology**
 
-- [Discriminative Feature Mining Based on Frequency Information and Metric Learning for Face Forgery Detection](https://doi.org/10.1109/tkde.2021.3117003), Jiaming Li, Hongtao Xie\*, **Lingyun Yu**, Xingyu Gao and Yongdong Zhang.
+  - [Discriminative Feature Mining Based on Frequency Information and Metric Learning for Face Forgery Detection](https://doi.org/10.1109/tkde.2021.3117003), Jiaming Li, Hongtao Xie\*, **Lingyun Yu**, Xingyu Gao and Yongdong Zhang.
 
     **IEEE Transactions on Knowledge and Data Engineering**
 
-- [REMOT: A Region-to-Whole Framework for Realistic Human Motion Transfer.](https://doi.org/10.1145/3503161.3547896), Quanwei Yang, Xinchen Liu, Wu Liu, Hongtao Xie, Xiaoyan Gu, **Lingyun Yu**, and Yongdong Zhang.
+  - [REMOT: A Region-to-Whole Framework for Realistic Human Motion Transfer.](https://doi.org/10.1145/3503161.3547896), Quanwei Yang, Xinchen Liu, Wu Liu, Hongtao Xie, Xiaoyan Gu, **Lingyun Yu**, and Yongdong Zhang.
 
     **ACM MM2022**
 
-- [PRRNet: Pixel-Region relation network for face forgery detection](https://doi.org/10.1016/j.patcog.2021.107950), Zhihua Shang, Hongtao Xie\*, Zhengjun Zha, **Lingyun Yu**, Yan Li, and Yongdong Zhang.
+  - [PRRNet: Pixel-Region relation network for face forgery detection](https://doi.org/10.1016/j.patcog.2021.107950), Zhihua Shang, Hongtao Xie\*, Zhengjun Zha, **Lingyun Yu**, Yan Li, and Yongdong Zhang.
 
     **Pattern Recognition**
 
 ### Before 2020
-- [Multimodal Inputs Driven Talking Face Generation With Spatial-Temporal Dependency](https://doi.org/10.1109/tcsvt.2020.2973374), **Lingyun Yu**, Jun Yu, Mengyan Li and Qiang Ling.
+  - [Multimodal Inputs Driven Talking Face Generation With Spatial-Temporal Dependency](https://doi.org/10.1109/tcsvt.2020.2973374), **Lingyun Yu**, Jun Yu, Mengyan Li and Qiang Ling.
 
     **IEEE Transactions on Circuits and Systems for Video Technology**
 
-- [BLTRCNN Based 3D Articulatory Movement Prediction: Learning Articulatory Synchronicity From Both Text and Audio Inputs](https://doi.org/10.1109/tmm.2018.2887027), **Lingyun Yu**, Jun Yu, and Qiang Ling.
+  - [BLTRCNN Based 3D Articulatory Movement Prediction: Learning Articulatory Synchronicity From Both Text and Audio Inputs](https://doi.org/10.1109/tmm.2018.2887027), **Lingyun Yu**, Jun Yu, and Qiang Ling.
 
     **IEEE Transactions on Multimedia**
 
-- [Mining Audio, Text and Visual information for Talking face generation](https://doi.org/10.1109/icdm.2019.00089), **Lingyun Yu**, Jun Yu.
+  - [Mining Audio, Text and Visual information for Talking face generation](https://doi.org/10.1109/icdm.2019.00089), **Lingyun Yu**, Jun Yu.
 
     **IEEE International Conference on Data Mining (ICDM) 2019 (Regular paper: 9.08% acceptance rate)**
 
-- [A realistic 3D articulatory animation system for emotional visual pronunciation](https://doi.org/10.1007/s11042-017-4578-0), **Lingyun Yu**, Jun Yu.
+  - [A realistic 3D articulatory animation system for emotional visual pronunciation](https://doi.org/10.1007/s11042-017-4578-0), **Lingyun Yu**, Jun Yu.
 
     **Multimedia Tools and Applications**
 
-- [Deep Neural Network Based 3D Articulatory Movement Prediction Using Both Text and Audio Inputs](https://doi.org/10.1007/978-3-030-05710-7_6), **Lingyun Yu**, Jun Yu, Ling Qiang.
+  - [Deep Neural Network Based 3D Articulatory Movement Prediction Using Both Text and Audio Inputs](https://doi.org/10.1007/978-3-030-05710-7_6), **Lingyun Yu**, Jun Yu, Ling Qiang.
 
     **International Conference on Multimedia Modeling**
 
-- [Synthesizing 3D Acoustic-Articulatory Mapping Trajectories: Predicting Articulatory Movements by Long-Term Recurrent Convolutional Neural Network.](https://doi.org/10.1109/vcip.2018.8698617), **Lingyun Yu**, Jun Yu, Ling Qiang.
+  - [Synthesizing 3D Acoustic-Articulatory Mapping Trajectories: Predicting Articulatory Movements by Long-Term Recurrent Convolutional Neural Network.](https://doi.org/10.1109/vcip.2018.8698617), **Lingyun Yu**, Jun Yu, Ling Qiang.
 
     **IEEE International Conference on Visual Communications and Image Processing (VCIP)**
 
-- [An Emotional Text-Driven 3D Visual Pronunciation System for Mandarin Chinese](https://doi.org/10.1007/978-981-10-3002-4_8), **Lingyun Yu**, Changwei Luo, Jun Yu.
+  - [An Emotional Text-Driven 3D Visual Pronunciation System for Mandarin Chinese](https://doi.org/10.1007/978-981-10-3002-4_8), **Lingyun Yu**, Changwei Luo, Jun Yu.
 
     **Chinese Conference on Pattern Recognition (CCPR)**
 
-- [Synthesizing Photo-Realistic 3D Talking Head: Learning Lip Synchronicity and Emotion from Audio and Video](https://doi.org/10.1109/icip.2018.8451618), Jun Yun, **Lingyun Yu**.
+  - [Synthesizing Photo-Realistic 3D Talking Head: Learning Lip Synchronicity and Emotion from Audio and Video](https://doi.org/10.1109/icip.2018.8451618), Jun Yun, **Lingyun Yu**.
 
     **IEEE International Conference on Image Processing (ICIP)**
 
-- [Beauty Product Retrieval Based on Regional Maximum Activation of Convolutions with Generalized Attention.](https://doi.org/10.1145/3343031.3356065), Jun Yun, **Lingyun Yu**, et al.
+  - [Beauty Product Retrieval Based on Regional Maximum Activation of Convolutions with Generalized Attention.](https://doi.org/10.1145/3343031.3356065), Jun Yun, **Lingyun Yu**, et al.
 
     **ACM MM 2019 workshop**
 
-- [Bidirectional Attention-Recognition Model for Fine-grained Object Classification](https://doi.org/10.1109/tmm.2019.2954747), Chuanbin Liu, **Lingyun Yu**, et al.
+  - [Bidirectional Attention-Recognition Model for Fine-grained Object Classification](https://doi.org/10.1109/tmm.2019.2954747), Chuanbin Liu, **Lingyun Yu**, et al.
 
     **IEEE Transactions on Multimedia**
 
