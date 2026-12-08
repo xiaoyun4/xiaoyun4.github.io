@@ -16,16 +16,16 @@ main:
     url: "/#-educations"
 
   - title: "Work Experience"
-    url: "/#-Work Experience"
+    url: "/#-work-experience"
 
   - title: "Research Funding"
-    url: "/#-Research Funding"
+    url: "/#-research-funding"
 
   - title: "Professional Activities"
-    url: "/#-Professional Activities"
+    url: "/#-professional-activities"
 
   - title: "Invited Talks"
-    url: "/#-Invited Talks"
+    url: "/#-invited-talks"
 
   - title: "Teaching"
-    url: "/#-teach"
+    url: "/#-teaching"
