@@ -78,15 +78,6 @@ Cong Li, **Lingyun Yu\***, Peiqi Jiang, Hongtao Xie 
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">IJCAI 2026(CCF B)</div><img src='images/500x300.png' alt="sym" width="100%"></div></div>
-<div class='paper-box-text' markdown="1">
-  
-[Latents-Inv:Robust Semantic Watermark via Dual-Path Mutual Information Redundancy for Diffusion Models](https://www.ijcai.org/proceedings/2026/0075.pdf) 
-
-Cong Li, **Lingyun Yu\***, Peiqi Jiang, Hongtao Xie 
-</div>
-</div>
-
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICLR 2026(CCF A)</div><img src='images/500x300.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
   
