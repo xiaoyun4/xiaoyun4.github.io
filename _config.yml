@@ -24,8 +24,8 @@ author:
   name             : "Lingyun Yu"
   avatar           : "images/lingyun.jpg"
   bio              : "Research Professor"
-  bio1             : "Tenured Associate Professor",
-  bio2             : "Doctoral Supervisor"
+  #bio1             : "Tenured Associate Professor",
+  #bio2             : "Doctoral Supervisor"
   employer         : "Tianjin University"
   location         : "Tianjin, China"
   pubmed           : 
