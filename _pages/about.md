@@ -81,7 +81,7 @@ Cong Li, **Lingyun Yu\***, Peiqi Jiang, Hongtao Xie 
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICLR 2026(CCF A)</div><img src='images/500x300.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
   
-[SDERASURE: Concept-Specific Trajectory Shifting for Concept Erasure via Adaptive Diffusion Classifier](https://www.ijcai.org/proceedings/2026/0075.pdf) 
+[SDERASURE: Concept-Specific Trajectory Shifting for Concept Erasure via Adaptive Diffusion Classifier](https://mlanthology.org/iclr/2026/miao2026iclr-sderasure/) 
 
 Fengyuan Miao, Shancheng Fang*, **Lingyun Yu\***, Yadong Qu, Yuhao Sun, Xiaorui Wang, Hongtao Xie
 </div>
