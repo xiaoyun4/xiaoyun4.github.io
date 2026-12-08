@@ -94,6 +94,19 @@ Fengyuan Miao, Shancheng Fang*, **Lingyun Yu\***, Yadong Qu, Yuhao Sun, Xiaorui 
 </div>
 </div>
 
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">中国科学:信息科学(CCF A)</div><img src='images/500x300.png' alt="sym" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+  
+[基于多流唇部感知转换器的深度伪造时序定位](https://scis.scichina.com/cn/2026/SSI-2025-0323.pdf) 
+王力，李紫光，于灵云，谢洪涛，张勇东\*
+
+</div>
+</div>
+
+# 📝 More Publications 
+
+
+
 # 🎖 Honors and Awards
 - *2021.10* Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet. 
 - *2021.09* Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet. 
