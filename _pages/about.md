@@ -19,13 +19,17 @@ redirect_from:
 
 I received my Ph.D. degree in Control Science and Engineering from the University of Science and Technology of China in July 2020, under the supervision of [Prof. Qiang Ling] (http://staff.ustc.edu.cn/~qling/) and continued my research as a postdoctoral researcher and an associate researcher, collaborating with [Prof. Yongdong Zhang](https://imcc.ustc.edu.cn/_upload/tpl/0d/13/3347/template3347/zhangyongdong.html) and [Prof. Hongtao Xie](https://imcc.ustc.edu.cn/_upload/tpl/0d/13/3347/template3347/xiehongtao.html) at IMCC-USTC lab (https://imcc.ustc.edu.cn/main.htm). Prior to that, I obtained my bachelor's degree from China University of Minging and Technology（CUMT）.
 
-My research interests include neural machine translation and computer vision. I have published more than 50 papers <a href='https://scholar.google.com/citations?hl=zh-CN&user=M1fL0BwAAAAJ&view_op=list_works&sortby=pubdate'> at the top international AI conferences.
+My research interests include neural machine translation and computer vision. I have published more than 50 papers <a href='https://scholar.google.com/citations?hl=zh-CN&user=M1fL0BwAAAAJ&view_op=list_works&sortby=pubdate'> at top international AI conferences.
 
 
 # 🔥 News
-- *2026.09*: &nbsp;🎉🎉 Two regular papers accepted by NeurIPS. Congrats to Huangchao Song and Yuhao Sun!. 
-- *2026.06*: &nbsp;🎉🎉 Regular paper accepted by IEEE TVCG. Congrats to Fengyuan Liu!.
-- *2026.05*: &nbsp;🎉🎉 Regular papers accepted by ICLR, ICML, IJCAI. Congrats to Fengyuan Miao, Yuhao Sun, and Cong Li!.
+- *2026.09*: &nbsp;🎉🎉 Two regular papers accepted by NeurIPS. Congrats to Huangchao Song and Yuhao Sun!
+- *2026.06*: &nbsp;🎉🎉 Regular paper accepted by IEEE TVCG. Congrats to Fengyuan Liu!
+- *2026.05*: &nbsp;🎉🎉 Regular papers accepted by ICLR, ICML, IJCAI. Congrats to Fengyuan Miao, Yuhao Sun, and Cong Li!
+- *2025.09*: &nbsp;🎉🎉 One Regular paper accepted by Neurocomputing!
+- *2025.07*: &nbsp;🎉🎉 Two Regular papers accepted by ICCV2025!
+- *2025.07*: &nbsp;🎉🎉 One Regular paper accepted by ACM MM2025!
+- *2025.01*: &nbsp;🎉🎉 Regular papers accepted by IEEE TMM&CGF!
 
 # 📝 Publications 
 
