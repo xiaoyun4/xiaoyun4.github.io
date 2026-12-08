@@ -33,25 +33,66 @@ My research interests include neural machine translation and computer vision. I 
 
 # 📝 Publications 
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">NeurIPS 2026</div><img src='images/1.png' alt="sym" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">NeurIPS 2026(CCF A)</div><img src='images/1.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
   
 [UpSafe°C: Upcycling for Controllable Safety in Large Language Models](https://arxiv.org/pdf/2510.02194) \| [\[code\]](https://github.com/HansSunY/UpSafe)
 
-Yuhao Sun, **Lingyun Yu'**, Zhuoer Xu, Kun Yang, Shiwen Cui, Yongdong Zhang, **Hongtao Xie'**
+Yuhao Sun, **Lingyun Yu\***, Zhuoer Xu, Kun Yang, Shiwen Cui, Yongdong Zhang, **Hongtao Xie\***
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">NeurIPS 2026</div><img src='images/500x300.png' alt="sym" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">NeurIPS 2026(CCF A)</div><img src='images/500x300.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
   
-[CLaW: Codec-Guided Adaptive Latent Watermarking for Traceable Diffusion Image Generation](https://arxiv.org/pdf/2610.39160) [code](https://github.com/HansSunY/UpSafe)
-
-Huangchao Song,  Lingyun Yu*, Cong Li, Peiqi Jiang, Mingqi Fang, Hongtao Xie*
+[CLaW: Codec-Guided Adaptive Latent Watermarking for Traceable Diffusion Image Generation](https://arxiv.org/pdf/2610.39160) 
+Huangchao Song,  **Lingyun Yu\***, Cong Li, Peiqi Jiang, Mingqi Fang, Hongtao Xie\*
 </div>
 </div>
 
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">TVCG(CCF A)</div><img src='images/500x300.png' alt="sym" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+  
+[SwapController: Towards improving identity and attribute control for diffusion-based face swapping](https://www.computer.org/csdl/journal/tg/2026/09/11557255/2hcZDr2RhTi) 
+Fengyuan Liu,  **Lingyun Yu\***,  Quanwei Yang, Runxin Liu, Yongdong Zhang,  Hongtao Xie\*
+</div>
+</div>
 
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICML 2026(CCF A)</div><img src='images/500x300.png' alt="sym" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+  
+[Orthogonal Concept Erasure for Diffusion Models](https://arxiv.org/pdf/2605.28902) \| [\[code\]](https://github.com/HansSunY/OCE)
+Yuhao Sun, **Lingyun Yu\***,  Haoxiang Xu,  Fengyuan Miao,  Zhuoer Xu,  Hongtao Xie 
+
+</div>
+</div>
+
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">IJCAI 2026(CCF B)</div><img src='images/500x300.png' alt="sym" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+  
+[Latents-Inv:Robust Semantic Watermark via Dual-Path Mutual Information Redundancy for Diffusion Models](https://www.ijcai.org/proceedings/2026/0075.pdf) 
+Cong Li, **Lingyun Yu\***, Peiqi Jiang, Hongtao Xie 
+
+</div>
+</div>
+
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">IJCAI 2026(CCF B)</div><img src='images/500x300.png' alt="sym" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+  
+[Latents-Inv:Robust Semantic Watermark via Dual-Path Mutual Information Redundancy for Diffusion Models](https://www.ijcai.org/proceedings/2026/0075.pdf) 
+Cong Li, **Lingyun Yu\***, Peiqi Jiang, Hongtao Xie 
+
+</div>
+</div>
+
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICLR 2026(CCF A)</div><img src='images/500x300.png' alt="sym" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+  
+[SDERASURE: Concept-Specific Trajectory Shifting for Concept Erasure via Adaptive Diffusion Classifier](https://www.ijcai.org/proceedings/2026/0075.pdf) 
+Fengyuan Miao, Shancheng Fang*, **Lingyun Yu\***, Yadong Qu, Yuhao Sun, Xiaorui Wang, Hongtao Xie
+
+</div>
+</div>
 
 # 🎖 Honors and Awards
 - *2021.10* Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet. 
