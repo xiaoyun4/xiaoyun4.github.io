@@ -38,7 +38,7 @@ My research interests include neural machine translation and computer vision. I 
   
 [UpSafe°C: Upcycling for Controllable Safety in Large Language Models](https://arxiv.org/pdf/2510.02194) \| [\[code\]](https://github.com/HansSunY/UpSafe)
 
-Yuhao Sun, Lingyun Yu*, Zhuoer Xu, Kun Yang, Shiwen Cui, Yongdong Zhang, Hongtao Xie*
+Yuhao Sun, Lingyun Yu**, Zhuoer Xu, Kun Yang, Shiwen Cui, Yongdong Zhang, Hongtao Xie**
 </div>
 </div>
 
