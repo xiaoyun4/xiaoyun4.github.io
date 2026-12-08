@@ -100,18 +100,12 @@ Fengyuan Miao, Shancheng Fang*, **Lingyun Yu\***, Yadong Qu, Yuhao Sun, Xiaorui 
 # 📝 More Publications 
 - **2025**
   
-**TalkingAvatar: Learning 3D Talking Human Avatar via NeRF**<br>
-<strong>Lingyun Yu,</strong> Chuang Chen\*, Chuanbin Liu, Wu Liu and Quanwei Yang<br>
-Neurocomputing
+**TalkingAvatar: Learning 3D Talking Human Avatar via NeRF**<br>, <strong>Lingyun Yu,</strong> Chuang Chen\*, Chuanbin Liu, Wu Liu and Quanwei Yang<br>, Neurocomputing
 
-**基于概念提示微调的生成图像检测**<br>
-王卓，方鸣骐，<strong>于灵云\*，</strong>谢洪涛<br>
-信息对抗技术<br>
+**基于概念提示微调的生成图像检测**<br>, 王卓，方鸣骐，<strong>于灵云\*，</strong>谢洪涛<br>, 信息对抗技术<br>
 荣获第七届”纵横“网络空间安全创新论坛优秀论文
 
-**Forensic-MoE: Exploring Comprehensive Synthetic Image Detection Traces with Mixture of Experts**<br>
-Mingqi Fang, Ziguang Li, <strong>Lingyun Yu*</strong>, Quanwei Yang, Hongtao Xie, Yongdong Zhang<br>
-ICCV2025
+**Forensic-MoE: Exploring Comprehensive Synthetic Image Detection Traces with Mixture of Experts**<br>, Mingqi Fang, Ziguang Li, <strong>Lingyun Yu*</strong>, Quanwei Yang, Hongtao Xie, Yongdong Zhang<br>, ICCV2025
 
 **GestureHYDRA: Semantic Co-speech Gesture Synthesis via Hybrid Modality Diffusion Transformer and Cascaded-Synchronized Retrieval-Augmented Generation**<br>
 Quanwei Yang, Luying Huang, Kaisiyuan Wang, Jiazhi Guan, Shengyi He, Fengguo Li, Hang Zhou, <strong>Lingyun Yu</strong>, Yingying Li, Haocheng Feng, Hongtao Xie<br>
