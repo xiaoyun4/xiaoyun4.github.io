@@ -279,9 +279,9 @@ Fengyuan Miao, Shancheng Fang*, **Lingyun Yu\***, Yadong Qu, Yuhao Sun, Xiaorui 
 - *2015.05*: Excellent graduates, CUMT
 
 # 📖 Educations
-- *2020/01-2020/04*: Visiting Student · the University of Sydney, Australia (USYD)
-- *2015/09-2020/07*: Doctor of Control Science and Engineering · University of Science and Technology of China (USTC)
-- *2011/09-2015/06*: Bachelor of Electrical Engineering and Automation · China University of Mining and Technology (CUMT)
+- *2020/01-2020/04*: Visiting Student, the University of Sydney, Australia (USYD)
+- *2015/09-2020/07*: Doctor of Control Science and Engineering, University of Science and Technology of China (USTC)
+- *2011/09-2015/06*: Bachelor of Electrical Engineering and Automation, China University of Mining and Technology (CUMT)
 
 # 💼 Work Experience
 - *2022.10-2026.9*: Associate Researcher, University of Science and Technology of China
