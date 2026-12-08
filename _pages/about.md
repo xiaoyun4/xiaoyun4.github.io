@@ -319,3 +319,6 @@ Fengyuan Miao, Shancheng Fang*, **Lingyun Yu\***, Yadong Qu, Yuhao Sun, Xiaorui 
 - *2026.12*, ChinaMM 2026专题论坛--面向具身智能的数据生成及安全治理技术研究. 
 - *2025.01*, VALSE Webinar 25-02期 总第373期 高密度解读AAAI 2025系列--多媒体内容理解与生成. 
 
+# 📖  Teaching
+
+
