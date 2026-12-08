@@ -16,6 +16,12 @@ redirect_from:
 {% assign url = gsDataBaseUrl | append: "google-scholar-stats/gs_data_shieldsio.json" %}
 
 <span class='anchor' id='about-me'></span>
+<h2 id="work-experience">Work Experience</h2>
+<h2 id="research-funding">Research Funding</h2>
+<h2 id="professional-activities">Professional Activities</h2>
+<h2 id="invited-talks">Invited Talks</h2>
+<h2 id="Teaching">Teaching</h2>
+
 
 Lingyun Yu is a Research Professor, the Tenured Associate Professor, at the School of New Media and Communication, Tianjin University.
 
