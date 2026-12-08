@@ -15,8 +15,17 @@ main:
   - title: "Educations"
     url: "/#-educations"
 
-  - title: "Invited Talks"
-    url: "/#-invited-talks"
+  - title: "Work Experience"
+    url: "/#-Work Experience"
 
-  - title: "Internships"
-    url: "/#-internships"
+  - title: "Research Funding"
+    url: "/#-Research Funding"
+
+  - title: "Professional Activities"
+    url: "/#-Professional Activities"
+
+  - title: "Invited Talks"
+    url: "/#-Invited Talks"
+
+  - title: "Teaching"
+    url: "/#-teach"
