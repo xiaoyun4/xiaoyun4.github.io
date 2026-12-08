@@ -136,7 +136,7 @@ Fengyuan Miao, Shancheng Fang*, **Lingyun Yu\***, Yadong Qu, Yuhao Sun, Xiaorui 
 
     **IEEE Transactions on Circuits and Systems for Video Technology**
 
-  - [IDSeq: Decoupled and Sequentially Detecting and Grounding Multi-modal MediaManipulation](https://ojs.aaai.org/index.php/AAAI/article/download/32029/34184), Runxin Liu, Tian Xie, Jiaming Li, **Lingyun Yu\***, and Hongtao Xie.
+  - [IDSeq: Decoupled and Sequentially Detecting and Grounding Multi-modal Media Manipulation](https://ojs.aaai.org/index.php/AAAI/article/download/32029/34184), Runxin Liu, Tian Xie, Jiaming Li, **Lingyun Yu\***, and Hongtao Xie.
 
     **The Thirty-Ninth AAAI Conference on Artificial Intelligence (AAAI2025)**
 
@@ -314,6 +314,6 @@ Fengyuan Miao, Shancheng Fang*, **Lingyun Yu\***, Yadong Qu, Yuhao Sun, Xiaorui 
 - Frontiers in Psychology
 
 # 💬 Invited Talks
-- *2021.06*, Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet. 
-- *2021.03*, Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet.  \| [\[video\]](https://github.com/)
+- *2026.12*, ChinaMM 2026专题论坛--面向具身智能的数据生成及安全治理技术研究. 
+- *2025.01*, VALSE Webinar 25-02期 总第373期 高密度解读AAAI 2025系列--多媒体内容理解与生成. 
 
