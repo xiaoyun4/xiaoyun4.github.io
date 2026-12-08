@@ -7,7 +7,7 @@
 
 # Site Settings
 title                    : "Lingyun Yu"
-# description              : "Lingyun Yu is a Research Professor (Tenured Associate Professor） at the School of New Media and Communication, Tianjin University."
+# description              : "Lingyun Yu is a Research Professor (Tenured Associate Professor) at the School of New Media and Communication, Tianjin University."
 repository               : "xiaoyun4/yuly-homepage.github.io"
 google_scholar_stats_use_cdn : true
 
@@ -23,7 +23,9 @@ baidu_site_verification  :  # get baidu_site_verification from https://ziyuan.ba
 author:
   name             : "Lingyun Yu"
   avatar           : "images/lingyun.jpg"
-  bio              : "Research Professor/Doctoral Supervisor, Tenured Associate Professor"
+  bio              : "Research Professor"
+  bio1             : "Tenured Associate Professor",
+  bio2             : "Doctoral Supervisor"
   location         : "Tianjin, China"
   employer         : "Tianjin University"
   pubmed           : 
@@ -45,7 +47,7 @@ author:
   lastfm           :
   linkedin         : # e.g., "linkedin username"
   dblp             : # e.g., "https://dblp.org/pid/xx/xxxx.html"
-  orcid            : "https://orcid.org/0000-0003-0546-5926"
+  #orcid            : "https://orcid.org/0000-0003-0546-5926"
   pinterest        :
   soundcloud       :
   stackoverflow    : # http://stackoverflow.com/users/123456/username
