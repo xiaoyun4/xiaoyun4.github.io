@@ -69,7 +69,7 @@ Yuhao Sun, **Lingyun Yu\***,  Haoxiang Xu,  Fengyuan Miao,  Zhuoer Xu,  Ho
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">IJCAI 2026(CCF B)</div><img src='images/500x300.png' alt="sym" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">IJCAI 2026(CCF B)</div><img src='images/IJCAI.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
   
 [Latents-Inv:Robust Semantic Watermark via Dual-Path Mutual Information Redundancy for Diffusion Models](https://www.ijcai.org/proceedings/2026/0075.pdf) 
@@ -87,7 +87,7 @@ Fengyuan Miao, Shancheng Fang*, **Lingyun Yu\***, Yadong Qu, Yuhao Sun, Xiaorui 
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">中国科学:信息科学(CCF A)</div><img src='images/500x300.png' alt="sym" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">中国科学:信息科学(CCF A)</div><img src='images/science.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
   
 [基于多流唇部感知转换器的深度伪造时序定位](https://scis.scichina.com/cn/2026/SSI-2025-0323.pdf) 
