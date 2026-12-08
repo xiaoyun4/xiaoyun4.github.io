@@ -60,7 +60,7 @@ Fengyuan Liu,  **Lingyun Yu\***,  Quanwei Yang, Runxin Liu, Yongdong Zhang, 
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICML 2026(CCF A)</div><img src='images/500x300.png' alt="sym" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICML 2026(CCF A)</div><img src='images/icml.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
   
 [Orthogonal Concept Erasure for Diffusion Models](https://arxiv.org/pdf/2605.28902) \| [\[code\]](https://github.com/HansSunY/OCE)
@@ -78,10 +78,10 @@ Cong Li, **Lingyun Yu\***, Peiqi Jiang, Hongtao Xie 
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICLR 2026(CCF A)</div><img src='images/500x300.png' alt="sym" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICLR 2026(CCF A)</div><img src='images/iclr.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
   
-[SDERASURE: Concept-Specific Trajectory Shifting for Concept Erasure via Adaptive Diffusion Classifier](https://mlanthology.org/iclr/2026/miao2026iclr-sderasure/) 
+[SDERASURE: Concept-Specific Trajectory Shifting for Concept Erasure via Adaptive Diffusion Classifier](https://openreview.net/pdf?id=EWM9JQ6gX7) 
 
 Fengyuan Miao, Shancheng Fang*, **Lingyun Yu\***, Yadong Qu, Yuhao Sun, Xiaorui Wang, Hongtao Xie
 </div>
