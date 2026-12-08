@@ -42,7 +42,7 @@ Yuhao Sun, **Lingyun Yu\***, Zhuoer Xu, Kun Yang, Shiwen Cui, Yongdong Zhang, Ho
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">NeurIPS 2026(CCF A)</div><img src='images/500x300.png' alt="sym" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">NeurIPS 2026(CCF A)</div><img src='images/nips.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
   
 [CLaW: Codec-Guided Adaptive Latent Watermarking for Traceable Diffusion Image Generation](https://arxiv.org/pdf/2610.39160) 
@@ -51,7 +51,7 @@ Huangchao Song,  **Lingyun Yu\***, Cong Li, Peiqi Jiang, Mingqi Fang, Hongtao X
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">TVCG(CCF A)</div><img src='images/500x300.png' alt="sym" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">TVCG(CCF A)</div><img src='images/tvcg.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
   
 [SwapController: Towards improving identity and attribute control for diffusion-based face swapping](https://www.computer.org/csdl/journal/tg/2026/09/11557255/2hcZDr2RhTi) 
