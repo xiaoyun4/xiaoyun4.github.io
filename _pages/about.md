@@ -33,6 +33,7 @@ My research interests include neural machine translation and computer vision. I 
 
 # 📝 Publications 
 
+- **2026**
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">NeurIPS 2026(CCF A)</div><img src='images/1.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
   
@@ -97,7 +98,14 @@ Fengyuan Miao, Shancheng Fang*, **Lingyun Yu\***, Yadong Qu, Yuhao Sun, Xiaorui 
 </div>
 
 # 📝 More Publications 
+- **2025**
 
+
+
+
+- **2024**
+
+- **2023**
 
 
 # 🎖 Honors and Awards
