@@ -228,8 +228,7 @@ Fengyuan Miao, Shancheng Fang*, **Lingyun Yu\***, Yadong Qu, Yuhao Sun, Xiaorui 
 
     **Pattern Recognition**
 
-### Before 2020
-
+- **Before 2020**
   - [Multimodal Inputs Driven Talking Face Generation With Spatial-Temporal Dependency](https://doi.org/10.1109/tcsvt.2020.2973374), **Lingyun Yu**, Jun Yu, Mengyan Li and Qiang Ling.
 
     **IEEE Transactions on Circuits and Systems for Video Technology**
