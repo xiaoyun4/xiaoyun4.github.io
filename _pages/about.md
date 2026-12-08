@@ -19,7 +19,7 @@ redirect_from:
 
 I received my Ph.D. degree in Control Science and Engineering from the University of Science and Technology of China in July 2020, under the supervision of [Prof. Qiang Ling](http://staff.ustc.edu.cn/~qling/) and continued my research as a postdoctoral researcher and an associate researcher, collaborating with [Prof. Yongdong Zhang](https://imcc.ustc.edu.cn/_upload/tpl/0d/13/3347/template3347/zhangyongdong.html) and [Prof. Hongtao Xie](https://imcc.ustc.edu.cn/_upload/tpl/0d/13/3347/template3347/xiehongtao.html) at IMCC-USTC lab (https://imcc.ustc.edu.cn/main.htm). Prior to that, I obtained my bachelor's degree from China University of Minging and Technology（CUMT）.
 
-My research interests include neural machine translation and computer vision. I have published more than 50 papers <a href='https://scholar.google.com/citations?hl=zh-CN&user=M1fL0BwAAAAJ&view_op=list_works&sortby=pubdate'> at top international AI conferences.
+My research interests include neural machine translation and computer vision. I have published more than 50 papers <a href='https://scholar.google.com/citations?hl=zh-CN&user=M1fL0BwAAAAJ&view_op=list_works&sortby=pubdate'>google scholar citations <strong><span id='total_cit'>260000+</span></strong></a> (You can also use google scholar badge <a href='https://scholar.google.com/citations?hl=zh-CN&user=M1fL0BwAAAAJ&view_op=list_works&sortby=pubdate'><img src="https://img.shields.io/endpoint?url={{ url | url_encode }}&logo=Google%20Scholar&labelColor=f6f6f6&color=9cf&style=flat&label=citations"></a>).
 
 
 # 🔥 News
