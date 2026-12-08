@@ -180,6 +180,7 @@ Mingqi Fang, <strong>Lingyun Yu∗</strong>, Hongtao Xie, Qingfeng Tan∗, Zhiyu
 IEEE Transactions on Computational Social Systems
 
 - **2023**
+  
 **RAIRNet: Region-Aware Identity Rectification for Face Forgery Detection**<br>
 Mingqi Fang, <strong>Lingyun Yu*,</strong> Hongtao Xie, Junqiang Wu, Zezheng Wang, Jiahong Li, Yongdong Zhang.<br>
 In Proceedings of the 31th ACM International Conference on Multimedia
@@ -196,7 +197,8 @@ ACM Transactions on the Web
 谢天，<strong>于灵云*</strong>，罗常伟，谢洪涛，张勇东<br>
 清华大学学报(自然科学版):1-16. DOI:10.16511/j.cnki.qhdxxb.2023.21.002.
 
-### 2021-2022
+- **2021-2022**
+
 **Multimodal Learning for Temporally Coherent Talking Face Generation with Articulator Synergy**<br>
 <strong>Lingyun Yu</strong>, Hongtao Xie and Yongdong Zhang.<br>
 IEEE Transactions on Multimedia
