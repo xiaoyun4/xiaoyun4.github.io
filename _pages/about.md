@@ -38,20 +38,20 @@ My research interests include neural machine translation and computer vision. I 
   
 [UpSafe°C: Upcycling for Controllable Safety in Large Language Models](https://arxiv.org/pdf/2510.02194) [code](https://github.com/HansSunY/UpSafe)
 
-Yuhao Sun, Lingyun Yu*, Zhuoer Xu, Kun Yang, Shiwen Cui, Yongdong Zhang, **Hongtao Xie***
+Yuhao Sun, Lingyun Yu*, Zhuoer Xu, Kun Yang, Shiwen Cui, Yongdong Zhang, Hongtao Xie*
 </div>
 </div>
 
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">NeurIPS 2026</div><img src='images/500x300.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
   
-[UpSafe°C: Upcycling for Controllable Safety in Large Language Models](https://arxiv.org/pdf/2510.02194) [code](https://github.com/HansSunY/UpSafe)
+[CLaW: Codec-Guided Adaptive Latent Watermarking for Traceable Diffusion Image Generation](https://arxiv.org/pdf/2610.39160) [code](https://github.com/HansSunY/UpSafe)
 
-Yuhao Sun, Lingyun Yu*, Zhuoer Xu, Kun Yang, Shiwen Cui, Yongdong Zhang, **Hongtao Xie***
+Huangchao Song,  Lingyun Yu*, Cong Li, Peiqi Jiang, Mingqi Fang, Hongtao Xie*
 </div>
 </div>
 
-- [Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet](https://github.com), A, B, C, **CVPR 2020**
+
 
 # 🎖 Honors and Awards
 - *2021.10* Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet. 
