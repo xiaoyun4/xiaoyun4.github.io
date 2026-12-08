@@ -108,9 +108,7 @@ Fengyuan Miao, Shancheng Fang*, **Lingyun Yu\***, Yadong Qu, Yuhao Sun, Xiaorui 
 
   - [基于概念提示微调的生成图像检测](https://castjournals.cast.org.cn/joweb/xxdkjs/CN/1254010454318191085), 王卓，方鸣骐，**于灵云\***，谢洪涛。
 
-    **信息对抗技术**
-
-    **荣获第七届“纵横”网络空间安全创新论坛优秀论文**
+    **信息对抗技术**，**荣获第七届“纵横”网络空间安全创新论坛优秀论文**
 
   - [Forensic-MoE: Exploring Comprehensive Synthetic Image Detection Traces with Mixture of Experts](https://doi.org/10.1109/iccv51701.2025.01651), Mingqi Fang, Ziguang Li, **Lingyun Yu\***, Quanwei Yang, Hongtao Xie, Yongdong Zhang.
 
