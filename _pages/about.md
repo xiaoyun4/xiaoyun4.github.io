@@ -67,6 +67,8 @@ Fengyuan Liu,  **Lingyun Yu\***,  Quanwei Yang, Runxin Liu, Yongdong Zhang, 
 [Orthogonal Concept Erasure for Diffusion Models](https://arxiv.org/pdf/2605.28902) \| [\[code\]](https://github.com/HansSunY/OCE)
 
 Yuhao Sun, **Lingyun Yu\***,  Haoxiang Xu,  Fengyuan Miao,  Zhuoer Xu,  Hongtao Xie 
+
+**oral，Spotlight paper（the top 2.2% of all submissions）**
 </div>
 </div>
 
