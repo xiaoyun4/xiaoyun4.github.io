@@ -270,16 +270,50 @@ Fengyuan Miao, Shancheng Fang*, **Lingyun Yu\***, Yadong Qu, Yuhao Sun, Xiaorui 
     **IEEE Transactions on Multimedia**
 
 # 🎖 Honors and Awards
-- *2021.10* Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet. 
-- *2021.09* Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet. 
+- *2025.12*  荣获2025年中国科学技术大学墨⼦杰出青年特资津贴⼀等资助
+- *2022.10*: 荣获第二届广播电视和网络视听人工智能应用创新大赛的创新项目优秀，[获奖公告](http://www.nrta.gov.cn/art/2022/11/1/art_113_62625.html)
+- *2020.05*: Excellent graduates, USTC
+- *2019.10*: Suzhou Industrial Park Scholarship, USTC
+- *2019.07*: 1st place, ACMMultimedia "AI Meets Beauty" challenge
+- *2017.09*: National Scholarships, USTC
+- *2015.05*: Excellent graduates, CUMT
 
 # 📖 Educations
-- *2019.06 - 2022.04 (now)*, Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet. 
-- *2015.09 - 2019.06*, Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet. 
+- *2020/01-2020/04*: Visiting Student · the University of Sydney, Australia (USYD)
+- *2015/09-2020/07*: Doctor of Control Science and Engineering · University of Science and Technology of China (USTC)
+- *2011/09-2015/06*: Bachelor of Electrical Engineering and Automation · China University of Mining and Technology (CUMT)
+
+# 💼 Work Experience
+- *2022.10-2026.9*: Associate Researcher, University of Science and Technology of China
+- *2020.08-2022.09*: Associate Researcher,  Hefei Comprehensive National Science Center
+- *2020.08-2022.09*: Postdoc, University of Science and Technology of China
+
+# 💰 Research Funding
+- *2026.01*: 获网络空间安全实验室开放课题资助
+- *2024.08*: National Nature Science Foundation of China
+- *2023.09*: 中国科学技术大学-校青年创新基金项目
+- *2022.12*: 国家重点研发计划项目-子课题
+- *2021.09*: Hefei Postdoctoral Research Activities Foundation
+- *2021.08*: National Nature Science Foundation of China
+- *2020.10*: China Postdoctoral Science Foundation
+- *2020.12*: Anhui Postdoctoral Research Activities Foundation
+
+# 🌐 Professional Activities
+- IEEE / CVF Computer Vision and Pattern Recognition Conference (CVPR)
+- International Conference on Computer Vision (ICCV)
+- IEEE Transactions on Information Forensics & Security
+- IEEE Transactions on Multimedia
+- IEEE Transactions on Circuits and Systems for Video Technology
+- ACM Transactions on Multimedia Computing, Communications, and Applications
+- IEEE Transactions on Computational Social Systems
+- Pattern Recognition
+- IEEE/ACM Transactions on Audio, Speech and Language Processing
+- Security and Communication Networks
+- ACM International Conference on Multimedia
+- Speech Communication
+- Frontiers in Psychology
 
 # 💬 Invited Talks
 - *2021.06*, Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet. 
 - *2021.03*, Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet.  \| [\[video\]](https://github.com/)
 
-# 💻 Internships
-- *2019.05 - 2020.02*, [Lorem](https://github.com/), China.
