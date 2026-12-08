@@ -291,12 +291,12 @@ Fengyuan Miao, Shancheng Fang*, **Lingyun Yu\***, Yadong Qu, Yuhao Sun, Xiaorui 
 - *2015/09-2020/07*: Doctor of Control Science and Engineering, University of Science and Technology of China (USTC)
 - *2011/09-2015/06*: Bachelor of Electrical Engineering and Automation, China University of Mining and Technology (CUMT)
 
-# 💼 Work Experience
+# 💼 <h2 id="work-experience">Work Experience</h2>
 - *2022.10-2026.9*: Associate Researcher, University of Science and Technology of China
 - *2020.08-2022.09*: Associate Researcher,  Hefei Comprehensive National Science Center
 - *2020.08-2022.09*: Postdoc, University of Science and Technology of China
 
-# 💰 Research Funding
+# 💰 <h2 id="research-funding">Research Funding</h2>
 - *2026.01*: 获网络空间安全实验室开放课题资助
 - *2024.08*: National Nature Science Foundation of China
 - *2023.09*: 中国科学技术大学-校青年创新基金项目
@@ -306,7 +306,7 @@ Fengyuan Miao, Shancheng Fang*, **Lingyun Yu\***, Yadong Qu, Yuhao Sun, Xiaorui 
 - *2020.10*: China Postdoctoral Science Foundation
 - *2020.12*: Anhui Postdoctoral Research Activities Foundation
 
-# 🌐 Professional Activities
+# 🌐 <h2 id="professional-activities">Professional Activities</h2>
 - IEEE / CVF Computer Vision and Pattern Recognition Conference (CVPR)
 - International Conference on Computer Vision (ICCV)
 - IEEE Transactions on Information Forensics & Security
@@ -321,10 +321,10 @@ Fengyuan Miao, Shancheng Fang*, **Lingyun Yu\***, Yadong Qu, Yuhao Sun, Xiaorui 
 - Speech Communication
 - Frontiers in Psychology
 
-# 💬 Invited Talks
+# 💬 <h2 id="invited-talks">Invited Talks</h2>
 - *2026.12*, ChinaMM 2026专题论坛--面向具身智能的数据生成及安全治理技术研究. 
 - *2025.01*, VALSE Webinar 25-02期 总第373期 高密度解读AAAI 2025系列--多媒体内容理解与生成. 
 
-# 📖  Teaching
+# 📖  <h2 id="Teaching">Teaching</h2>
 
 
