@@ -246,7 +246,7 @@ Fengyuan Miao, Shancheng Fang*, **Lingyun Yu\***, Yadong Qu, Yuhao Sun, Xiaorui 
 
   - [Mining Audio, Text and Visual information for Talking face generation](https://doi.org/10.1109/icdm.2019.00089), **Lingyun Yu**, Jun Yu.
 
-    **IEEE International Conference on Data Mining (ICDM) 2019 (Regular paper: 9.08% acceptance rate)**
+    **IEEE International Conference on Data Mining (ICDM) 2019 <span style="color: #B42318;"><strong>(Regular paper: 9.08% acceptance rate)<strong></span>
 
   - [A realistic 3D articulatory animation system for emotional visual pronunciation](https://doi.org/10.1007/s11042-017-4578-0), **Lingyun Yu**, Jun Yu.
 
