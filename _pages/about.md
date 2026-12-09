@@ -278,7 +278,7 @@ Fengyuan Miao, Shancheng Fang*, **Lingyun Yu\***, Yadong Qu, Yuhao Sun, Xiaorui 
 
 # 🎖 Honors and Awards
 - *2025.12*  荣获2025年中国科学技术大学墨⼦杰出青年特资津贴⼀等资助
-- *2022.10*: 荣获第二届广播电视和网络视听人工智能应用创新大赛的创新项目优秀，[获奖公告](http://www.nrta.gov.cn/art/2022/11/1/art_113_62625.html)
+- *2022.10*: 荣获第二届广播电视和网络视听人工智能应用创新大赛的创新项目优秀
 - *2020.05*: Excellent graduates, USTC
 - *2019.10*: Suzhou Industrial Park Scholarship, USTC
 - *2019.07*: 1st place, ACM Multimedia "AI Meets Beauty" challenge
