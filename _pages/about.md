@@ -28,7 +28,7 @@ I received my Ph.D. degree in Control Science and Engineering from the Universit
 
 My research interests mainly include **AI Truthworthy and Security**, such as **AI-generated image detection, Proactive defense, LLM/MLLM safety, and recently popular Agentic safety**. Besides, I am also interested in **Human-centric Video Generation and Controllable Generation**.
 
-
+<span style="color: #1d4ed8;"><strong> Alaways looking for working with highly motivated students, in terms of Undergraduate/Master/PhD students. Strong programming and mathematical skills, as well as good communication, are preferred. Please contact me by email (lingyun_26 AT tju.edu.cn), together with resume and transcripts.<strong>
 # 🔥 News
 - *2026.09*: &nbsp;🎉🎉 Two regular papers accepted by NeurIPS. Congrats to Huangchao Song and Yuhao Sun!
 - *2026.06*: &nbsp;🎉🎉 Regular paper accepted by IEEE TVCG. Congrats to Fengyuan Liu!
