@@ -30,6 +30,8 @@ My research interests mainly include **AI Truthworthy and Security**, such as **
 
 
 <span style="color: #1d4ed8;"><strong> [NOTE]: Alaways looking for working with highly motivated students, in terms of Undergraduate/Master/PhD students. Strong programming and mathematical skills, as well as good communication, are preferred. Please contact me by email (lingyun_26 AT tju.edu.cn), together with resume and transcripts.<strong>
+
+<span style="color: #1d4ed8;"><strong> 欢迎有科研热情、积极主动的本科生实习生、硕士生和博士生联系我，探讨科研合作机会。具备扎实的编程能力、数学基础和善于沟通的同学优先考虑。有意向的同学请将个人简历和成绩单发送至lingyun_26 AT tju.edu.cn。<strong>
 # 🔥 News
 - *2026.09*: &nbsp;🎉🎉 Two regular papers accepted by NeurIPS. Congrats to Huangchao Song and Yuhao Sun!
 - *2026.06*: &nbsp;🎉🎉 Regular paper accepted by IEEE TVCG. Congrats to Fengyuan Liu!
