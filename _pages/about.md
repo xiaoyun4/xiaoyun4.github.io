@@ -36,6 +36,7 @@ My research interests mainly include **AI Truthworthy and Security**, such as **
 <span style="color: #B42318;"><strong> 面向2027级硕士研究生统考考生，拟招收1–2名。请有意向的同学联系。<strong>
 
 # 🔥 News
+- *2026.12*: &nbsp;🎉🎉 Two regular papers accepted by ICLR2027. Congrats to Zizhen Tang and Runxin Liu!
 - *2026.09*: &nbsp;🎉🎉 Two regular papers accepted by NeurIPS. Congrats to Huangchao Song and Yuhao Sun!
 - *2026.06*: &nbsp;🎉🎉 Regular paper accepted by IEEE TVCG. Congrats to Fengyuan Liu!
 - *2026.05*: &nbsp;🎉🎉 Regular papers accepted by ICLR, ICML, IJCAI. Congrats to Fengyuan Miao, Yuhao Sun, and Cong Li!
@@ -47,6 +48,23 @@ My research interests mainly include **AI Truthworthy and Security**, such as **
 # 📝 Publications
 
 - **2026**
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICLR 2027(CCF A)</div><img src='images/iclr27-1.png' alt="sym" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+  
+[SeLo-Mark: Robust Localized Watermarking with Content-Derived Semantic Codes for Facial Integrity Verification]
+ZiZhen Tang, Lingyun Yu, Cong Li, Hongtao Xie
+</div>
+</div>
+
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICLR 2027(CCF A)</div><img src='images/iclr27-2.png' alt="sym" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+  
+[WorldNoise: Making Video Diffusion Models See the 3D World through Geometric Noise]
+Runxin Liu, Yang Chen, Yingwei Pan, Lingyun Yu, Hongtao Xie, Ting Yao, Tao Mei, Yongdong Zhang
+</div>
+</div>
+
+
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">NeurIPS 2026(CCF A)</div><img src='images/1.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
   
