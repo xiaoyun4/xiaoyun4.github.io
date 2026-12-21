@@ -51,7 +51,8 @@ My research interests mainly include **AI Truthworthy and Security**, such as **
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICLR 2027(CCF A)</div><img src='images/iclr27-1.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
   
-[SeLo-Mark: Robust Localized Watermarking with Content-Derived Semantic Codes for Facial Integrity Verification]
+SeLo-Mark: Robust Localized Watermarking with Content-Derived Semantic Codes for Facial Integrity Verification
+
 ZiZhen Tang, Lingyun Yu, Cong Li, Hongtao Xie
 </div>
 </div>
@@ -59,7 +60,8 @@ ZiZhen Tang, Lingyun Yu, Cong Li, Hongtao Xie
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICLR 2027(CCF A)</div><img src='images/iclr27-2.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
   
-[WorldNoise: Making Video Diffusion Models See the 3D World through Geometric Noise]
+WorldNoise: Making Video Diffusion Models See the 3D World through Geometric Noise
+
 Runxin Liu, Yang Chen, Yingwei Pan, Lingyun Yu, Hongtao Xie, Ting Yao, Tao Mei, Yongdong Zhang
 </div>
 </div>
